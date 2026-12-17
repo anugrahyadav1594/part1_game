@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+.next/
+out/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.env
+frontend/out/
+backend/alembic/versions/__pycache__/
+.DS_Store
